@@ -39,6 +39,32 @@
     subtheme: neurosymbolic
     abstract: |-
       Neuro-symbolic learning was proposed to address challenges with training neural networks for complex reasoning tasks with the added benefits of interpretability, reliability, and efficiency. Neuro-symbolic learning methods traditionally train neural models in conjunction with symbolic programs, but they face significant challenges that limit them to simplistic problems. On the other hand, purely-neural foundation models now reach state-of-the-art performance through prompting rather than training, but they are often unreliable and lack interpretability. Supplementing foundation models with symbolic programs, which we call neuro-symbolic prompting, provides a way to use these models for complex reasoning tasks. Doing so raises the question: What role does specialized model training as part of neuro-symbolic learning have in the age of foundation models? To explore this question, we highlight three pitfalls of traditional neuro-symbolic learning with respect to the compute, data, and programs leading to generalization problems. This position paper argues that foundation models enable generalizable neuro-symbolic solutions, offering a path towards achieving the original goals of neuro-symbolic learning without the downsides of training from scratch.
+  - title: 'Forecasting Shockable In-Hospital Cardiac Arrest from Continuous Telemetry'
+    link: https://openreview.net/pdf?id=Xpo7k7exva
+    authors: Mayank Keoliya, Seewon Choi, Neelay Velingker, Alaia Solko-Breslin, Alireza Oraii, Sameed Ahmed M. Khatana, Mayur Naik, Gary E. Weissman, Eric Wong, Rajeev Alur, Rajat Deo
+    conference: Machine Learning for Health Symposium Findings (ML4H), 2026
+    short: ML4H 2026
+    website: null
+    blog: 
+    github: 
+    external: true
+    themes: [interpretability]
+    subtheme: scientific-healthcare
+    abstract: |-
+      Recent advances in artificial intelligence (AI) for cardiology have shown promise in detecting existing cardiac conditions and stratifying long-term risk from electrocardiograms (ECGs). We introduce, and answer positively, a new question: can AI forecast the onset of impending shockable cardiac arrest rhythms—ventricular tachycardia (VT) and ventricular fibrillation (VF)—from continuous telemetry? A key challenge is the lack of telemetry datasets that combine hours-long recordings with precise annotations of event onsets to support modeling of evolving cardiac instability and timely prediction. We address this gap by collecting PennVT, a novel in-hospital telemetry dataset comprising 9,368 hours of continuous telemetry from 911 hospitalized patients, including 80 VT/VF events. We develop CAMEL, an ECG-language model that directly tokenizes raw waveforms, and evaluate it in a rolling forecasting setting. For a two-hour forecasting horizon, CAMEL provides at least 10 minutes of advance warning for 57.5% of VT/VF events, while 91.8% of control patients receive no alarm. CAMEL achieves 0.832 AUROC, outperforming ECG measurement models and vital-sign-based risk scores by 0.083 and 0.209, respectively. Furthermore, CAMEL generates 3.07 false alarms per patient-day, compared with 5.64-9.78 for prior ECG foundation models, highlighting the importance of learned waveform representations for VT/VF forecasting.
+  - title: 'Assessing Evolving Risk of Adverse Clinical Events'
+    link: https://openreview.net/pdf?id=30XSoFLfD7
+    authors: Seewon Choi, Mayank Keoliya, Mayur Naik, Eric Wong, Rajeev Alur
+    conference: Machine Learning for Health Symposium Proceedings (ML4H), 2026
+    short: ML4H 2026
+    website: null
+    blog: 
+    github: 
+    external: true
+    themes: [interpretability]
+    subtheme: scientific-healthcare
+    abstract: |-
+      Real-time forecasting of adverse clinical events promises to improve patient outcomes by enabling earlier treatment. In such settings, models regularly produce risk estimates that are converted into alarms based on thresholds. However, metrics currently used to evaluate forecasting models-AUROC, AUPRC, and alarm-level metrics such as event sensitivity and alarm PPV-are insufficient, since they do not distinguish the relative temporal ordering and evolution of risk estimates. We formalize this gap and introduce two threshold-free metrics for evaluating risk trajectories. The first, intra-patient AUROC, measures whether a patient's within-horizon risk ranks above their pre-horizon risk. The second, trajectory oscillation intensity (TOI), quantifies repeated changes in direction. Across eight dataset--task settings, models with high pooled AUROC often show poor intra-patient AUROC. Ranking models by intra-patient AUROC instead of pooled AUROC reverses the relative order in 36.5% of model comparisons. Furthermore, models with similar AUROC and alarm metrics can differ by more than sevenfold in TOI. We therefore argue that continuous risk forecasts should be evaluated at the trajectory level using intra-patient AUROC and TOI alongside pooled discrimination and alarm-level metrics.
   - title: 'Detecting Safety Violations Across Many Agent Traces'
     link: https://arxiv.org/abs/2604.11806
     authors: Adam Stein, Davis Brown, Hamed Hassani, Mayur Naik, Eric Wong
